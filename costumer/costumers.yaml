@@ -1,0 +1,81 @@
+type: collection.insomnia.rest/5.0
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1761603287982
+  modified: 1761603287982
+  description: ""
+collection:
+  - name: Customers
+    meta:
+      id: fld_3857d457bad84a5f80e0695db596bc76
+      created: 1761690350218
+      modified: 1761690350218
+      sortKey: -1761690350218
+      description: ""
+    children:
+      - url: localhost:3000/customers
+        name: New Request
+        meta:
+          id: req_5d3caaf0c3344ee18ac4c3883733c736
+          created: 1761690352099
+          modified: 1761695466007
+          isPrivate: false
+          description: ""
+          sortKey: -1761690352099
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"email": "webersongiovaniiii@gmail.com",
+            	"nome": "Weberson"
+            	
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:3000/customers
+        name: New Request
+        meta:
+          id: req_2fc02851755945348cc1515ed1168438
+          created: 1761690714229
+          modified: 1761690721330
+          isPrivate: false
+          description: ""
+          sortKey: -1761690714229
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1761603297961
+    modified: 1761603297961
+environments:
+  name: Base Environment
+  meta:
+    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1761603297959
+    modified: 1761603297959
+    isPrivate: false

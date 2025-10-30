@@ -1,0 +1,155 @@
+type: collection.insomnia.rest/5.0
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1761603287982
+  modified: 1761603287982
+  description: ""
+collection:
+  - name: Employee
+    meta:
+      id: fld_50a12538c8834ed494393ffcc364986d
+      created: 1761864334579
+      modified: 1761864334579
+      sortKey: -1761864334579
+      description: ""
+    children:
+      - url: localhost:3000/employee
+        name: Pegando todos os funcionário
+        meta:
+          id: req_4c2eb81d921b4e8dba051beadb1fb545
+          created: 1761776863283
+          modified: 1761864347282
+          isPrivate: false
+          description: ""
+          sortKey: -1761864343838
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:3000/employee
+        name: Criando Funcionário
+        meta:
+          id: req_3576847ad45043208751dcaeb8375dba
+          created: 1761785097859
+          modified: 1761864348764
+          isPrivate: false
+          description: ""
+          sortKey: -1761864343938
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"email": "webersongiova2ni@gmail.com",
+            	"nome": "Weberson"
+            	
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:3000/employee/2
+        name: Deletando Funcionários
+        meta:
+          id: req_95a255dc4b4345dea2780d3192c5fefa
+          created: 1761860333836
+          modified: 1761864343755
+          isPrivate: false
+          description: ""
+          sortKey: -1761864343738
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:3000/employee/1
+        name: Atualizando Funcionários
+        meta:
+          id: req_06c4ac54e13240b8afb0388ac7c34c90
+          created: 1761862978832
+          modified: 1761864350711
+          isPrivate: false
+          description: ""
+          sortKey: -1761864344138
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"id": 1,
+            	"email": "webersongiova2n2i@gmail.com",
+            	"nome": "Weberson"
+            	
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:3000/employee/2
+        name: Pegando um funcionário
+        meta:
+          id: req_dfd3642fac694217b1c1d7a6fa1157ff
+          created: 1761863408928
+          modified: 1761864349834
+          isPrivate: false
+          description: ""
+          sortKey: -1761864344038
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1761603297961
+    modified: 1761603297961
+environments:
+  name: Base Environment
+  meta:
+    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1761603297959
+    modified: 1761603297959
+    isPrivate: false
